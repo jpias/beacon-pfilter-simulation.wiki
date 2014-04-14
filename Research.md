@@ -13,6 +13,8 @@ Links and notes for ibeacon indoor location
 * Trilateration for more than 3 points that do not intersect at one point, nonlinear optimization - http://gis.stackexchange.com/questions/40660/trilateration-algorithm-for-n-amount-of-points
 * Trilateration math, precision discussion - http://stackoverflow.com/questions/20332856/triangulate-example-for-ibeacons
 * Trilateration math with examples - http://everything2.com/title/Triangulate
+* A localization strategy based on n-times trilateral centroid with weight - http://onlinelibrary.wiley.com/doi/10.1002/dac.2332/abstract
+* BLE (iBeacons) Trilateration - http://stackoverflow.com/questions/19424412/ble-ibeacons-trilateration/20967649#20967649
 
 ##Distance 
 * RSSI calculations - http://stackoverflow.com/questions/20416218/understanding-ibeacon-distancing
