@@ -31,6 +31,7 @@ Links and notes for ibeacon indoor location
 * Indoor wireless navigation - http://www.egr.msu.edu/classes/ece480/capstone/spring11/group02/index.html
 * Sensor fusion on Android devices - http://www.youtube.com/watch?v=C7JQ7Rpwn2k
 * Pedometer - http://stackoverflow.com/questions/16392142/android-accelerometer-profiling/16539643#16539643
+* Sensor fusion ios - http://stackoverflow.com/questions/5894580/sensor-fusion-on-ios-devices
 
 ##Particle filters
 * Particle filter for iBeacon slides - http://blog.andrewcraze.com/2013/12/19/ibeacons-particle-filters-and-cocoaheads/
