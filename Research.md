@@ -33,6 +33,7 @@ Links and notes for ibeacon indoor location
 * Pedometer - http://stackoverflow.com/questions/16392142/android-accelerometer-profiling/16539643#16539643
 * Sensor fusion ios - http://stackoverflow.com/questions/5894580/sensor-fusion-on-ios-devices
 * Madgwick sensoe fusion - http://stackoverflow.com/questions/17788043/madgwicks-sensor-fusion-algorithm-on-ios
+
 ##Particle filters
 * Particle filter for iBeacon slides - http://blog.andrewcraze.com/2013/12/19/ibeacons-particle-filters-and-cocoaheads/
   * code -  https://bitbucket.org/codeswell/ibeacon-localization/src
