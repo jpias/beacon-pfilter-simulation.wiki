@@ -15,6 +15,9 @@ Links and notes for ibeacon indoor location
 * Trilateration math with examples - http://everything2.com/title/Triangulate
 * A localization strategy based on n-times trilateral centroid with weight - http://onlinelibrary.wiley.com/doi/10.1002/dac.2332/abstract
 * BLE (iBeacons) Trilateration - http://stackoverflow.com/questions/19424412/ble-ibeacons-trilateration/20967649#20967649
+* Accurate Mobile Robot Localization in indoor environments using
+Bluetooth - http://www.cse.iitm.ac.in/~ravi/papers/Ashwin_ICRA10.pdf
+* Mobile Robot Localization based on Ultra-Wide-Band Ranging: A Particle Filter Approach - http://www.mrpt.org/paperuwb-particle-filter-localization/
 
 ##Distance 
 * RSSI calculations - http://stackoverflow.com/questions/20416218/understanding-ibeacon-distancing
