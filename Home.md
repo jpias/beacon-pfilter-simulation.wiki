@@ -46,7 +46,7 @@ Bluetooth - http://www.cse.iitm.ac.in/~ravi/papers/Ashwin_ICRA10.pdf
 * "Continuous location and direction estimation with multiple sensors using particle ﬁltering" - http://elib.dlr.de/44240/1/mfi06-particle-final.pdf
 * Online simulation - https://www.cs.utexas.edu/~teammco/misc/particle_filter/
 * Pertilce filter for beacons - http://dsp.stackexchange.com/questions/9993/how-to-enhance-pedestrian-dead-reckoning-using-particle-filter
-* Difference between Kalaman and Particle filter - http://stats.stackexchange.com/questions/2149/what-is-the-difference-between-a-particle-filter-sequential-monte-carlo-and-a
+* Difference between Kalman and Particle filter - http://stats.stackexchange.com/questions/2149/what-is-the-difference-between-a-particle-filter-sequential-monte-carlo-and-a
 * A Precise Indoor Localization Approach based on 
 Particle Filter and Dynamic Exclusion Techniques - http://www.macrothink.org/journal/index.php/npa/article/viewFile/3717/3396
 * Particle filters and their applications - http://web.mit.edu/16.412j/www/html/Advanced%20lectures/Slides/Hsaio_plinval_miller_ParticleFiltersPrint.pdf
